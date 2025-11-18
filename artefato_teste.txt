@@ -1,0 +1,6 @@
+
+Arquivo de teste para o repositório de artefatos.
+Este arquivo está sendo criado como parte da prática da disciplina de Projeto de Software,
+com foco em Governança, ITIL, COBIT e ESG.
+
+Objetivo: iniciar o controle de artefatos do projeto de software.
